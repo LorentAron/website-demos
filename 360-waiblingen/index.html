@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>360° Gyros and More – Waiblingen</title>
+<meta name="description" content="Griechische Küche in Waiblingen: Gyros, Bifteki, Souvlaki. Fronackerstraße 20, 71332 Waiblingen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--blau:#0d3b66;--blau2:#134e86;--sand:#faf3e6;--gold:#e9a23b;--text:#1d2633;--grau:#5b6676;--weiss:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--sand);line-height:1.6}
+a{color:inherit}
+.demo{background:var(--gold);color:#2a1a00;text-align:center;font-size:.85rem;padding:.5rem 1rem;font-weight:600}
+nav{position:sticky;top:0;z-index:10;background:rgba(13,59,102,.96);backdrop-filter:blur(6px);color:#fff}
+nav .in{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.9rem 1rem}
+.logo{font-family:Fraunces,serif;font-weight:800;font-size:1.35rem;letter-spacing:.5px}
+.logo span{color:var(--gold)}
+nav ul{display:flex;gap:1.4rem;list-style:none;font-size:.95rem}
+nav ul a{text-decoration:none;opacity:.9}
+nav ul a:hover{opacity:1;color:var(--gold)}
+.hero{background:radial-gradient(1200px 500px at 80% -10%,#1d6fb8 0,transparent 60%),linear-gradient(160deg,var(--blau),#082640);color:#fff;padding:6rem 1rem 7rem;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto 0 -1px 0;height:60px;background:var(--sand);clip-path:ellipse(70% 100% at 50% 100%)}
+.hero .in{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center}
+.badge{display:inline-flex;gap:.5rem;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:.35rem .8rem;border-radius:99px;font-size:.85rem;margin-bottom:1.2rem}
+.badge b{color:var(--gold)}
+h1{font-family:Fraunces,serif;font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.05;margin-bottom:1rem}
+h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:1.15rem;opacity:.9;max-width:34rem;margin-bottom:2rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.9rem 1.5rem;border-radius:12px;font-weight:600;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--gold);color:#2a1a00}
+.btn.line{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.teller{aspect-ratio:1;border-radius:50%;background:conic-gradient(from 0deg,#f6e7c8,#fff 25%,#f6e7c8 50%,#fff 75%,#f6e7c8);box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 18px #fff;display:grid;place-items:center;text-align:center;color:var(--blau);font-family:Fraunces,serif}
+.teller div{font-size:5rem;line-height:1}
+.teller small{display:block;font-family:Inter;font-size:.9rem;color:var(--grau);margin-top:.4rem}
+section{padding:5rem 1rem}
+.wrap{max-width:1100px;margin:auto}
+h2{font-family:Fraunces,serif;font-size:clamp(1.8rem,4vw,2.6rem);color:var(--blau);margin-bottom:.6rem}
+.sub{color:var(--grau);margin-bottom:2.5rem;max-width:40rem}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.karte{background:#fff;border-radius:18px;padding:1.6rem;box-shadow:0 8px 30px rgba(13,59,102,.07)}
+.karte .ico{font-size:2rem;margin-bottom:.6rem}
+.karte h3{font-size:1.1rem;margin-bottom:.3rem}
+.karte p{color:var(--grau);font-size:.95rem}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:1rem 3rem}
+.gericht{display:flex;align-items:baseline;gap:.6rem;padding:.9rem 0;border-bottom:1px dashed #d9cdb6}
+.gericht b{font-weight:600}
+.gericht i{flex:1;border-bottom:1px dotted #c8b896;transform:translateY(-4px)}
+.gericht span{font-weight:600;color:var(--blau)}
+.gericht small{display:block;color:var(--grau);font-size:.85rem}
+.hinweis{margin-top:1.5rem;font-size:.85rem;color:var(--grau);background:#fff7e6;border-left:4px solid var(--gold);padding:.8rem 1rem;border-radius:8px}
+.stimmen{background:var(--blau);color:#fff}
+.stimmen h2{color:#fff}
+.stimmen .sub{color:#c9d6e6}
+.zitat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:1.5rem}
+.zitat .sterne{color:var(--gold);letter-spacing:2px;margin-bottom:.5rem}
+.zitat p{opacity:.92}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:stretch}
+table{width:100%;border-collapse:collapse}
+td{padding:.55rem 0;border-bottom:1px solid #eadfca}
+td:last-child{text-align:right;font-weight:600}
+.zu{color:#b0412e}
+.map{border-radius:18px;overflow:hidden;min-height:320px;background:#dfe7ef}
+.map iframe{width:100%;height:100%;min-height:320px;border:0}
+footer{background:#082640;color:#9fb3c8;padding:2.5rem 1rem;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.call{position:fixed;right:1rem;bottom:1rem;background:var(--gold);color:#2a1a00;padding:.9rem 1.2rem;border-radius:99px;font-weight:700;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none}
+@media(max-width:820px){
+ nav ul{display:none}
+ .hero{padding:4rem 1rem 5rem}
+ .hero .in,.info,.menu{grid-template-columns:1fr}
+ .teller{display:none}
+ .grid3{grid-template-columns:1fr}
+ .call{display:block}
+}
+</style>
+</head>
+<body>
+<div class="demo">Entwurf – unverbindlicher Vorschlag für 360° Gyros and More. Diese Seite ist noch nicht offiziell.</div>
+<nav><div class="in">
+ <div class="logo">360<span>°</span> Gyros &amp; More</div>
+ <ul><li><a href="#karte">Speisekarte</a></li><li><a href="#ueber">Über uns</a></li><li><a href="#zeiten">Öffnungszeiten</a></li><li><a href="#anfahrt">Anfahrt</a></li></ul>
+</div></nav>
+
+<header class="hero"><div class="in">
+ <div>
+  <div class="badge">★ <b>4,8</b> bei über 790 Google-Bewertungen</div>
+  <h1>Griechisch essen<br>in <em>Waiblingen</em>.</h1>
+  <p>Frisches Gyros, Bifteki und Souvlaki, gemacht mit Liebe von Alexandros und Nikolaos. Zum Hiersitzen, Mitnehmen oder Liefern lassen.</p>
+  <div class="btns">
+   <a class="btn gold" href="tel:+4971511652971">Jetzt anrufen</a>
+   <a class="btn line" href="#karte">Zur Speisekarte</a>
+  </div>
+ </div>
+ <div class="teller"><div>🥙<small>Gyros and More<br>Waiblingen</small></div></div>
+</div></header>
+
+<section id="ueber"><div class="wrap">
+ <h2>Warum 360°?</h2>
+ <p class="sub">Weil bei uns alles rund ist: gute Portionen, faire Preise und ein Lokal, in dem man sich wie im Wohnzimmer fühlt.</p>
+ <div class="grid3">
+  <div class="karte"><div class="ico">🔥</div><h3>Frisch vom Spieß</h3><p>Unser Gyros wird jeden Tag frisch geschichtet und knusprig gegrillt.</p></div>
+  <div class="karte"><div class="ico">👨‍👩‍👧</div><h3>Familiär</h3><p>Zwei Wirte, die bis zu 15 Stunden am Tag für ihre Gäste da sind.</p></div>
+  <div class="karte"><div class="ico">🛵</div><h3>Auch zum Mitnehmen</h3><p>Abholen oder bequem über Lieferando nach Hause bestellen.</p></div>
+ </div>
+</div></section>
+
+<section id="karte" style="background:#fff"><div class="wrap">
+ <h2>Speisekarte</h2>
+ <p class="sub">Eine Auswahl unserer Klassiker.</p>
+ <div class="menu">
+  <div class="gericht"><div><b>Gyros-Teller</b><small>mit Pommes, Tzatziki und Salat</small></div><i></i><span>–,– €</span></div>
+  <div class="gericht"><div><b>Gyros Pita</b><small>im warmen Fladenbrot</small></div><i></i><span>–,– €</span></div>
+  <div class="gericht"><div><b>Bifteki</b><small>gefüllt mit Schafskäse</small></div><i></i><span>–,– €</span></div>
+  <div class="gericht"><div><b>Souvlaki</b><small>zwei Spieße vom Grill</small></div><i></i><span>–,– €</span></div>
+  <div class="gericht"><div><b>Bauernsalat</b><small>mit Feta und Oliven</small></div><i></i><span>–,– €</span></div>
+  <div class="gericht"><div><b>Tzatziki</b><small>hausgemacht</small></div><i></i><span>–,– €</span></div>
+ </div>
+ <p class="hinweis">Platzhalter: Gerichte und Preise werden mit Ihrer echten Speisekarte ersetzt.</p>
+</div></section>
+
+<section class="stimmen"><div class="wrap">
+ <h2>Das sagen unsere Gäste</h2>
+ <p class="sub">Über 790 Bewertungen mit durchschnittlich 4,8 Sternen.</p>
+ <div class="grid3">
+  <div class="zitat"><div class="sterne">★★★★★</div><p>Platz für eine echte Bewertung Ihrer Gäste.</p></div>
+  <div class="zitat"><div class="sterne">★★★★★</div><p>Platz für eine echte Bewertung Ihrer Gäste.</p></div>
+  <div class="zitat"><div class="sterne">★★★★★</div><p>Platz für eine echte Bewertung Ihrer Gäste.</p></div>
+ </div>
+</div></section>
+
+<section id="zeiten"><div class="wrap info">
+ <div>
+  <h2>Öffnungszeiten</h2>
+  <table>
+   <tr><td>Montag</td><td class="zu">Ruhetag</td></tr>
+   <tr><td>Dienstag – Samstag</td><td>11:00 – 22:00</td></tr>
+   <tr><td>Sonntag</td><td>11:00 – 20:00</td></tr>
+  </table>
+  <p style="margin-top:1.5rem"><b>Fronackerstraße 20</b><br>71332 Waiblingen<br><a href="tel:+4971511652971">07151 1652971</a></p>
+  <p style="margin-top:.8rem"><a href="https://www.instagram.com/threesixty.wn/">Instagram: @threesixty.wn</a></p>
+ </div>
+ <div class="map" id="anfahrt"><iframe loading="lazy" title="Karte" src="https://www.openstreetmap.org/export/embed.html?bbox=9.2955%2C48.8275%2C9.3055%2C48.8335&amp;layer=mapnik"></iframe></div>
+</div></section>
+
+<footer><div class="wrap">
+ <div>© 2026 360° Gyros and More · Waiblingen</div>
+ <div><a href="#">Impressum</a> · <a href="#">Datenschutz</a></div>
+</div></footer>
+<a class="call" href="tel:+4971511652971">📞 Anrufen</a>
+</body>
+</html>
