@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rems Tack Restaurant – Waiblingen</title>
+<meta name="description" content="Arabische Küche, Shawarma und Teigspezialitäten in Waiblingen. Neustädter Straße 4.">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--haupt:#1f7a6b;--dunkel:#0e2a26;--akzent:#e8b04b;--hell:#fbf7f0;--text:#1d2633;--grau:#5b6676}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--hell);line-height:1.6}
+a{color:inherit}
+.demo{background:var(--akzent);color:#1a1200;text-align:center;font-size:.85rem;padding:.5rem 1rem;font-weight:600}
+nav{position:sticky;top:0;z-index:10;background:var(--dunkel);color:#fff}
+nav .in{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.9rem 1rem}
+.logo{font-family:'Lora',serif;font-weight:800;font-size:1.35rem}
+nav ul{display:flex;gap:1.4rem;list-style:none;font-size:.95rem}
+nav ul a{text-decoration:none;opacity:.9}
+nav ul a:hover{color:var(--akzent)}
+.hero{background:radial-gradient(1000px 500px at 85% -10%,var(--haupt) 0,transparent 60%),linear-gradient(160deg,var(--dunkel),#0b0f16);color:#fff;padding:6rem 1rem 7rem;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto 0 -1px 0;height:60px;background:var(--hell);clip-path:ellipse(70% 100% at 50% 100%)}
+.hero .in{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center}
+.badge{display:inline-flex;gap:.5rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:.35rem .8rem;border-radius:99px;font-size:.85rem;margin-bottom:1.2rem}
+.badge b{color:var(--akzent)}
+h1{font-family:'Lora',serif;font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.05;margin-bottom:1rem}
+h1 em{font-style:normal;color:var(--akzent)}
+.hero p{font-size:1.15rem;opacity:.9;max-width:34rem;margin-bottom:2rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.9rem 1.5rem;border-radius:12px;font-weight:600;text-decoration:none}
+.btn.voll{background:var(--akzent);color:#1a1200}
+.btn.linie{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.symbol{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff 0,#f3efe7 70%);box-shadow:0 30px 60px rgba(0,0,0,.4),inset 0 0 0 16px rgba(255,255,255,.9);display:grid;place-items:center;font-size:6rem}
+section{padding:5rem 1rem}
+.wrap{max-width:1100px;margin:auto}
+h2{font-family:'Lora',serif;font-size:clamp(1.8rem,4vw,2.6rem);color:var(--dunkel);margin-bottom:.6rem}
+.sub{color:var(--grau);margin-bottom:2.5rem;max-width:40rem}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.karte{background:#fff;border-radius:18px;padding:1.6rem;box-shadow:0 8px 30px rgba(0,0,0,.06)}
+.karte .ico{font-size:2rem;margin-bottom:.6rem}
+.karte h3{font-size:1.1rem;margin-bottom:.3rem}
+.karte p{color:var(--grau);font-size:.95rem}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:0 3rem}
+.gericht{display:flex;align-items:baseline;gap:.6rem;padding:.9rem 0;border-bottom:1px dashed #d8d2c4}
+.gericht b{font-weight:600}
+.gericht i{flex:1}
+.gericht span{font-weight:600;color:var(--haupt)}
+.gericht small{display:block;color:var(--grau);font-size:.85rem}
+.hinweis{margin-top:1.5rem;font-size:.85rem;color:var(--grau);background:#fff8e8;border-left:4px solid var(--akzent);padding:.8rem 1rem;border-radius:8px}
+.stimmen{background:var(--dunkel);color:#fff}
+.stimmen h2{color:#fff}
+.stimmen .sub{color:#cfd6df}
+.zitat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:1.5rem}
+.zitat .sterne{color:var(--akzent);letter-spacing:2px;margin-bottom:.5rem}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+table{width:100%;border-collapse:collapse}
+td{padding:.55rem 0;border-bottom:1px solid #e4ddcf}
+td:last-child{text-align:right;font-weight:600}
+.zu{color:#b0412e}
+.map{border-radius:18px;overflow:hidden;min-height:320px;background:#dfe5ea}
+.map iframe{width:100%;height:100%;min-height:320px;border:0}
+footer{background:#0b0f16;color:#9aa6b4;padding:2.5rem 1rem;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.anruf{position:fixed;right:1rem;bottom:1rem;background:var(--akzent);color:#1a1200;padding:.9rem 1.2rem;border-radius:99px;font-weight:700;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none}
+@media(max-width:820px){
+ nav ul{display:none}
+ .hero{padding:4rem 1rem 5rem}
+ .hero .in,.info,.menu,.grid3{grid-template-columns:1fr}
+ .symbol{display:none}
+ .anruf{display:block}
+}
+</style>
+</head>
+<body>
+<div class="demo">Entwurf – unverbindlicher Vorschlag für Rems Tack Restaurant. Diese Seite ist noch nicht offiziell.</div>
+<nav><div class="in">
+ <div class="logo">REMS <span style="color:var(--akzent)">TACK</span></div>
+ <ul><li><a href="#karte">Speisekarte</a></li><li><a href="#ueber">Über uns</a></li><li><a href="#zeiten">Öffnungszeiten</a></li><li><a href="#anfahrt">Anfahrt</a></li></ul>
+</div></nav>
+<header class="hero"><div class="in">
+ <div>
+  <div class="badge">★ <b>4,8</b> bei über 200 Google-Bewertungen</div>
+  <h1>Arabische Küche<br>in <em>Waiblingen</em>.</h1>
+  <p>Shawarma, frisch gebackene Teigspezialitäten und herzliche Gastfreundschaft. Kommen Sie vorbei oder bestellen Sie nach Hause.</p>
+  <div class="btns"><a class="btn voll" href="tel:+491778772013">Jetzt anrufen</a><a class="btn linie" href="#karte">Zur Speisekarte</a></div>
+ </div>
+ <div class="symbol">🌯</div>
+</div></header>
+<section id="ueber"><div class="wrap">
+ <h2>Gastfreundschaft wie zu Hause</h2>
+ <p class="sub">Bei uns schmeckt es nach Familie: traditionelle Rezepte, frisch zubereitet und mit Liebe serviert.</p>
+ <div class="grid3"><div class="karte"><div class="ico">🌯</div><h3>Shawarma</h3><p>Saftig, gewürzt und frisch vom Grill.</p></div><div class="karte"><div class="ico">🥟</div><h3>Aus dem Ofen</h3><p>Teigspezialitäten, frisch gebacken.</p></div><div class="karte"><div class="ico">🥗</div><h3>Halal &amp; frisch</h3><p>Frische Zutaten und halal zubereitet.</p></div></div>
+</div></section>
+<section id="karte" style="background:#fff"><div class="wrap">
+ <h2>Speisekarte</h2>
+ <p class="sub">Eine Auswahl unserer Klassiker.</p>
+ <div class="menu"><div class="gericht"><div><b>Shawarma Hähnchen</b><small>im Fladenbrot mit Knoblauchcreme</small></div><i></i><span>–,– €</span></div><div class="gericht"><div><b>Shawarma Teller</b><small>mit Reis, Salat und Soßen</small></div><i></i><span>–,– €</span></div><div class="gericht"><div><b>Falafel</b><small>hausgemacht, mit Tahini</small></div><i></i><span>–,– €</span></div><div class="gericht"><div><b>Fatayer</b><small>gefüllte Teigtaschen</small></div><i></i><span>–,– €</span></div><div class="gericht"><div><b>Manakish</b><small>Fladenbrot mit Zaatar</small></div><i></i><span>–,– €</span></div><div class="gericht"><div><b>Hummus</b><small>cremig, mit Olivenöl</small></div><i></i><span>–,– €</span></div></div>
+ <p class="hinweis">Platzhalter: Gerichte und Preise werden mit Ihrer echten Karte ersetzt.</p>
+</div></section>
+<section class="stimmen"><div class="wrap">
+ <h2>Das sagen unsere Gäste</h2>
+ <p class="sub">205 Bewertungen mit durchschnittlich 4,8 Sternen.</p>
+ <div class="grid3"><div class="zitat"><div class="sterne">★★★★★</div><p>Platz für eine echte Bewertung Ihrer Gäste.</p></div><div class="zitat"><div class="sterne">★★★★★</div><p>Platz für eine echte Bewertung Ihrer Gäste.</p></div><div class="zitat"><div class="sterne">★★★★★</div><p>Platz für eine echte Bewertung Ihrer Gäste.</p></div></div>
+</div></section>
+<section id="zeiten"><div class="wrap info">
+ <div>
+  <h2>Öffnungszeiten</h2>
+  <table><tr><td>Montag</td><td class=zu>Geschlossen</td></tr><tr><td>Dienstag – Sonntag</td><td>12:00 – 22:00</td></tr></table>
+  <p style="margin-top:1.5rem"><b>Neustädter Straße 4</b><br>71334 Waiblingen<br><a href="tel:+491778772013">0177 8772013</a></p>
+  
+ </div>
+ <div class="map" id="anfahrt"><iframe loading="lazy" title="Karte" src="https://www.openstreetmap.org/export/embed.html?bbox=9.3143%2C48.8309%2C9.3263%2C48.8369&amp;layer=mapnik&amp;marker=48.8339023%2C9.3203066"></iframe></div>
+</div></section>
+<footer><div class="wrap">
+ <div>© 2026 Rems Tack Restaurant · Waiblingen</div>
+ <div><a href="#">Impressum</a> · <a href="#">Datenschutz</a></div>
+</div></footer>
+<a class="anruf" href="tel:+491778772013">📞 Anrufen</a>
+</body>
+</html>
